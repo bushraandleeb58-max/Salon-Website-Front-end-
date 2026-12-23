@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Glow & Glamour</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top"
+        style="background: rgba(10, 10, 12, 0.85); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255,255,255,0.08);">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gradient fs-3" href="index.html">Glow & Glamour</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold"
+                            href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-pink" href="booking.html">Book Appointment</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold">Get In <span class="text-gradient">Touch</span></h1>
+                <p class="text-secondary">We would love to answer your questions or schedule a visit</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-6">
+                    <div class="glass-card">
+                        <h3 class="mb-4 text-gradient">Send Us A Message</h3>
+                        <form action="save_appointment.php" method="POST">
+                            <input type="text" name="name" class="form-control mb-3" placeholder="Your Name" required>
+                            <input type="email" name="email" class="form-control mb-3" placeholder="Your Email"
+                                required>
+                            <textarea name="message" class="form-control mb-3" rows="4" placeholder="Your Message"
+                                required></textarea>
+                            <button type="submit" class="btn btn-pink w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="glass-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="mb-4 text-gradient">Contact Details</h3>
+                            <p class="text-secondary mb-3"><strong>Address:</strong> Main Luxury Avenue, Hyderabad,
+                                Pakistan</p>
+                            <p class="text-secondary mb-3"><strong>Phone:</strong> +92 300 1234567</p>
+                            <p class="text-secondary mb-3"><strong>Timing:</strong> Mon - Sun (11:00 AM - 09:00 PM)</p>
+                        </div>
+                        <div class="text-center mt-4">
+                            <h5>Follow Us</h5>
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 text-center border-top border-secondary mt-5">
+        <p class="text-secondary mb-0">&copy; 2026 Glow & Glamour Salon. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

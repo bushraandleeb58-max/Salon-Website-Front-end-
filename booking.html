@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Glow & Glamour</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top"
+        style="background: rgba(10, 10, 12, 0.85); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255,255,255,0.08);">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gradient fs-3" href="index.html">Glow & Glamour</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold"
+                            href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link text-white mx-2 fw-semibold" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-pink" href="booking.html">Book Appointment</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <div class="container my-5 py-3">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0 text-center">
+                <img src="imges/salon img.png" class="img-fluid img-3d" alt="Salon Model">
+            </div>
+
+            <div class="col-lg-6">
+                <div class="glass-card">
+                    <h2 class="mb-4 text-gradient">Book Your Glow</h2>
+
+                    <!-- Error-Free Pure Frontend Form -->
+                    <form onsubmit="event.preventDefault(); alert('Appointment Booked Successfully!');">
+                        <input type="text" name="name" class="form-control mb-3" placeholder="Full Name" required>
+                        <input type="email" name="email" class="form-control mb-3" placeholder="Email Address" required>
+                        <input type="tel" name="phone" class="form-control mb-3" placeholder="Phone Number" required>
+
+                        <select name="service" class="form-select mb-3" required>
+                            <option value="" disabled selected style="color:gray;">Select Service</option>
+                            <option value="Hair Care" style="color:black;">Hair Care</option>
+                            <option value="Body Spa" style="color:black;">Body Spa</option>
+                            <option value="Makeup" style="color:black;">Makeup</option>
+                            <option value="Facial" style="color:black;">Facial</option>
+                            <option value="Nail Art" style="color:black;">Nail Art</option>
+                        </select>
+
+                        <div class="row">
+                            <div class="col-6"><input type="date" name="booking_date" class="form-control mb-3"
+                                    required></div>
+                            <div class="col-6"><input type="time" name="booking_time" class="form-control mb-3"
+                                    required></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-pink w-100">Confirm Booking</button>
+                    </form>
+
+                    <hr class="my-4 border-secondary">
+                    <div class="text-center">
+                        <h5>Follow Us</h5>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-4 text-center border-top border-secondary mt-5">
+        <p class="text-secondary mb-0">&copy; 2026 Glow & Glamour Salon. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
